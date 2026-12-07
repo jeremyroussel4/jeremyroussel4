@@ -13,7 +13,12 @@
 ### Développement web
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,vite,nodejs,express,mongodb,sqlite,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,vite,nodejs,express,mongodb,sqlite,vitest,git,github,vscode" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Cloudinary-Image%20hosting-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/jsPDF-PDF%20generation-FF6B6B?style=flat-square" alt="jsPDF" />
+  <img src="https://img.shields.io/badge/html--to--image-HTML%20capture-555555?style=flat-square" alt="html-to-image" />
 </p>
 
 ### Qualité logicielle & tests
@@ -37,7 +42,7 @@
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [**Menu Maker — Qwenta**](https://github.com/jeremyroussel4/menu-maker-qwenta) | Projet 9 : cadrage fonctionnel et technique, veille, user stories, découpage Kanban et proposition d'architecture pour une application de création de menus. | Vue.js 3 · Vite · Node.js · Express · MongoDB |
+| [**Menu Maker — Qwenta**](https://github.com/jeremyroussel4/menu-maker-qwenta) | Projet 9 : cadrage fonctionnel et technique, veille, user stories, découpage Kanban et proposition d'architecture pour une application de création de menus. | **Stack envisagée :** Vue.js 3 · Vite · Node.js · Express · MongoDB · Cloudinary |
 | [**Kasa**](https://github.com/jeremyroussel4/kasa) | Application de location immobilière : composants réutilisables, navigation et affichage dynamique des logements. | React · React Router · Vite · Vitest |
 | [**Campagne de tests — 724 Events**](https://github.com/jeremyroussel4/campagne-tests-724events) | Préparation et exécution d'une campagne de tests fonctionnels et exploratoires, documentation des anomalies et bilan de campagne. | Test logiciel · Cahier de recette · Anomalies |
 | [**Portfolio Sophie Bluel**](https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel) | Galerie dynamique avec JavaScript, authentification et espace d'administration connecté à une API. | HTML · CSS · JavaScript · Node.js · Express · SQLite |
