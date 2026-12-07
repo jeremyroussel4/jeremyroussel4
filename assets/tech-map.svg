@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Cartographie céleste de mes technologies">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="48%" r="70%">
+      <stop offset="0" stop-color="#101a31"/>
+      <stop offset="1" stop-color="#040614"/>
+    </radialGradient>
+    <radialGradient id="globe" cx="34%" cy="27%" r="78%">
+      <stop offset="0" stop-color="#1b3150"/>
+      <stop offset=".62" stop-color="#0b1429"/>
+      <stop offset="1" stop-color="#060a18"/>
+    </radialGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5cffd9" stop-opacity=".65"/>
+      <stop offset=".5" stop-color="#a78bfa" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#d8bd83" stop-opacity=".6"/>
+    </linearGradient>
+    <clipPath id="globe-clip">
+      <circle cx="450" cy="210" r="132"/>
+    </clipPath>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="420" fill="url(#space)"/>
+
+  <!-- Quiet star field -->
+  <g fill="#d8bd83">
+    <circle cx="102" cy="82" r="1.5" opacity=".65"/>
+    <circle cx="178" cy="316" r="1" opacity=".55"/>
+    <circle cx="272" cy="126" r="1.2" opacity=".45"/>
+    <circle cx="350" cy="55" r="1" opacity=".5"/>
+    <circle cx="565" cy="46" r="1.1" opacity=".5"/>
+    <circle cx="694" cy="94" r="1.4" opacity=".55"/>
+    <circle cx="774" cy="300" r="1.2" opacity=".5"/>
+    <circle cx="835" cy="174" r="1" opacity=".6"/>
+    <circle cx="724" cy="365" r="1" opacity=".4"/>
+    <circle cx="230" cy="220" r="1" opacity=".35"/>
+  </g>
+  <g fill="#5cffd9">
+    <circle cx="145" cy="188" r="1.8" opacity=".7"/>
+    <circle cx="306" cy="354" r="1.5" opacity=".6"/>
+    <circle cx="618" cy="342" r="1.6" opacity=".55"/>
+    <circle cx="795" cy="112" r="1.8" opacity=".6"/>
+  </g>
+
+  <!-- Fine constellation traces echoing the header -->
+  <g fill="none" stroke="#d8bd83" stroke-width="1" opacity=".28">
+    <path d="M92 250 L154 207 L213 239 L254 192"/>
+    <path d="M652 250 L704 218 L760 244 L816 202"/>
+  </g>
+  <g fill="#d8bd83" opacity=".6">
+    <circle cx="92" cy="250" r="2"/><circle cx="154" cy="207" r="2"/>
+    <circle cx="213" cy="239" r="2"/><circle cx="254" cy="192" r="2"/>
+    <circle cx="652" cy="250" r="2"/><circle cx="704" cy="218" r="2"/>
+    <circle cx="760" cy="244" r="2"/><circle cx="816" cy="202" r="2"/>
+  </g>
+
+  <!-- A calm globe, not a glowing helmet -->
+  <circle cx="450" cy="210" r="151" fill="#5cffd9" opacity=".045" filter="url(#soft-glow)"/>
+  <circle cx="450" cy="210" r="132" fill="url(#globe)" stroke="url(#orbit)" stroke-width="1.4"/>
+  <g clip-path="url(#globe-clip)" fill="none">
+    <ellipse cx="450" cy="210" rx="132" ry="48" stroke="#5cffd9" stroke-width="1" opacity=".32"/>
+    <ellipse cx="450" cy="210" rx="132" ry="88" stroke="#a78bfa" stroke-width=".8" opacity=".22"/>
+    <ellipse cx="450" cy="210" rx="48" ry="132" stroke="#5cffd9" stroke-width=".9" opacity=".27"/>
+    <ellipse cx="450" cy="210" rx="91" ry="132" stroke="#d8bd83" stroke-width=".7" opacity=".2" transform="rotate(32 450 210)"/>
+    <path d="M318 210 H582 M450 78 V342" stroke="#d8bd83" stroke-width=".7" opacity=".16"/>
+  </g>
+
+  <!-- A single restrained orbit -->
+  <ellipse cx="450" cy="210" rx="190" ry="77" fill="none" stroke="url(#orbit)" stroke-width="1" opacity=".48" transform="rotate(-16 450 210)"/>
+  <ellipse cx="450" cy="210" rx="174" ry="104" fill="none" stroke="#5cffd9" stroke-width=".7" opacity=".22" transform="rotate(24 450 210)"/>
+
+  <!-- Technologies as points on a quiet map -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing=".5">
+    <g transform="translate(282 173)">
+      <circle r="3" fill="#5cffd9"/><text x="-12" y="4" text-anchor="end" fill="#8debd9">react</text>
+    </g>
+    <g transform="translate(373 94)">
+      <circle r="3" fill="#5cffd9"/><text x="0" y="-13" text-anchor="middle" fill="#8debd9">js</text>
+    </g>
+    <g transform="translate(350 290)">
+      <circle r="3" fill="#5cffd9"/><text x="-10" y="20" text-anchor="end" fill="#8debd9">html</text>
+    </g>
+    <g transform="translate(552 139)">
+      <circle r="3" fill="#5cffd9"/><text x="12" y="4" fill="#8debd9">vue</text>
+    </g>
+    <g transform="translate(548 276)">
+      <circle r="3" fill="#5cffd9"/><text x="12" y="4" fill="#8debd9">css</text>
+    </g>
+    <g transform="translate(468 326)">
+      <circle r="3" fill="#a78bfa"/><text x="0" y="20" text-anchor="middle" fill="#c1b2f3">vitest</text>
+    </g>
+    <g transform="translate(521 87)">
+      <circle r="3" fill="#a78bfa"/><text x="12" y="4" fill="#c1b2f3">node</text>
+    </g>
+    <g transform="translate(450 210)" opacity=".8">
+      <circle r="3.5" fill="#d8bd83"/>
+      <text x="0" y="24" text-anchor="middle" fill="#e6d5aa" font-size="10" letter-spacing="2">GIT</text>
+    </g>
+  </g>
+</svg>
