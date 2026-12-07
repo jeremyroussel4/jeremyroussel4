@@ -4,19 +4,15 @@
   <img src="./assets/star-atlas.svg" alt="Jérémy Roussel — Explorer. Construire. Comprendre." width="100%" />
 </p>
 
-## Technologies & notions explorées
+## Technologies
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-444444?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
@@ -25,26 +21,8 @@
 </p>
 
 <p align="center">
-  <sub>Une cartographie de ce que j'utilise, de ce que j'ai rencontré et de ce que je continue d'explorer — à des degrés différents de pratique.</sub>
+  <sub>Une cartographie de ce que j'utilise, de ce que j'explore et de ce que j'apprends encore.</sub>
 </p>
-
-### Langages, interfaces & environnement
-
-JavaScript · HTML · CSS · JSX · React · Vue · Vite · Node.js · Express
-
-### JavaScript & React
-
-DOM · événements · fonctions · tableaux · map / forEach · props · composants · state · useState · useEffect · React Router · rendu conditionnel · clés (key) · appels API · fetch · JSON
-
-### Données & outils
-
-API REST · MongoDB · SQLite · Git · GitHub · npm · outils de développement · responsive design
-
-### Qualité & organisation
-
-Vitest · tests fonctionnels · tests exploratoires · cas de test · recherche et signalement d'anomalies · user stories · Kanban · analyse du besoin · spécifications techniques
-
-<sub>Cette liste rassemble des notions et outils rencontrés pendant mon parcours : elle ne signifie pas que je les maîtrise tous au même niveau.</sub>
 
 <p align="center">
   <a href="https://coddy.tech/refer?ref=qfl8Zm3QtvWl">
