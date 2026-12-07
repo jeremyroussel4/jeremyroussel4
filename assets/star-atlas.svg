@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jérémy Roussel — Explorer, construire, comprendre</title>
+  <desc id="desc">Une carte céleste minimaliste sur fond bleu nuit, avec des constellations dorées et turquoise.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="1" stop-color="#101b2a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#d7b978" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#d7b978" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="8" fill="url(#bg)"/>
+  <circle cx="935" cy="170" r="220" fill="url(#glow)"/>
+  <g fill="none" stroke="#b99b62" stroke-opacity=".48" stroke-width="1.2">
+    <path d="M760 58 L852 103 L948 66 L1035 132 L1120 92"/>
+    <path d="M852 103 L884 205 L982 248 L1035 132"/>
+    <path d="M948 66 L982 248 L1094 286"/>
+    <path d="M760 58 L700 142 L790 225 L884 205"/>
+    <path d="M790 225 L730 300 L870 316 L982 248"/>
+    <path d="M1035 132 L1120 92 L1160 190 L1094 286"/>
+  </g>
+  <g fill="#e1c58a">
+    <circle cx="760" cy="58" r="3.2"/><circle cx="852" cy="103" r="2.4"/>
+    <circle cx="948" cy="66" r="3.4"/><circle cx="1035" cy="132" r="2.8"/>
+    <circle cx="1120" cy="92" r="3.1"/><circle cx="884" cy="205" r="2.7"/>
+    <circle cx="982" cy="248" r="3.5"/><circle cx="1094" cy="286" r="2.5"/>
+    <circle cx="700" cy="142" r="2.1"/><circle cx="790" cy="225" r="3"/>
+    <circle cx="730" cy="300" r="2.3"/><circle cx="870" cy="316" r="2"/>
+    <circle cx="1160" cy="190" r="2.2"/>
+  </g>
+  <g fill="#66c9c1">
+    <circle cx="812" cy="164" r="2.3"/><circle cx="1067" cy="210" r="2.2"/>
+    <circle cx="918" cy="292" r="1.8"/><circle cx="1142" cy="42" r="1.8"/>
+  </g>
+  <g fill="#d9e0e9" opacity=".58">
+    <circle cx="680" cy="42" r="1"/><circle cx="742" cy="250" r="1"/>
+    <circle cx="820" cy="34" r="1.1"/><circle cx="910" cy="128" r="1"/>
+    <circle cx="1000" cy="32" r="1"/><circle cx="1080" cy="42" r="1"/>
+    <circle cx="1170" cy="320" r="1"/><circle cx="660" cy="330" r="1"/>
+    <circle cx="950" cy="330" r="1"/><circle cx="1140" cy="250" r="1"/>
+  </g>
+  <path d="M74 70 H176" stroke="#66c9c1" stroke-width="2"/>
+  <text x="74" y="112" fill="#c6a96d" font-family="Georgia,serif" font-size="15" letter-spacing="4">CARNET NUMÉRIQUE</text>
+  <text x="70" y="190" fill="#f1eee7" font-family="Georgia,serif" font-size="58" letter-spacing="1">JÉRÉMY ROUSSEL</text>
+  <text x="74" y="238" fill="#cbd4df" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">Explorer. Construire. Comprendre.</text>
+  <text x="74" y="296" fill="#8e9baa" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">DÉVELOPPEMENT WEB  ·  JAVASCRIPT  ·  REACT  ·  QUALITÉ LOGICIELLE</text>
+  <path d="M74 320 H490" stroke="#b99b62" stroke-opacity=".5"/>
+</svg>
