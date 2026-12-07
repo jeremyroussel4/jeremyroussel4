@@ -1,102 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Sphère 3D de technologies en orbite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Cartographie céleste de mes technologies">
   <defs>
-    <radialGradient id="ts-halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0"   stop-color="#5cffd9" stop-opacity="0.3"/>
-      <stop offset="0.6" stop-color="#5cffd9" stop-opacity="0.05"/>
-      <stop offset="1"   stop-color="#5cffd9" stop-opacity="0"/>
+    <radialGradient id="space" cx="50%" cy="48%" r="70%">
+      <stop offset="0" stop-color="#101a31"/>
+      <stop offset="1" stop-color="#040614"/>
     </radialGradient>
-    <radialGradient id="ts-sphere" cx="0.35" cy="0.3" r="0.7">
-      <stop offset="0"   stop-color="#1a2a52"/>
-      <stop offset="0.6" stop-color="#0a0f24"/>
-      <stop offset="1"   stop-color="#040614"/>
+    <radialGradient id="globe" cx="34%" cy="27%" r="78%">
+      <stop offset="0" stop-color="#1b3150"/>
+      <stop offset=".62" stop-color="#0b1429"/>
+      <stop offset="1" stop-color="#060a18"/>
     </radialGradient>
-    <radialGradient id="ts-shine" cx="0.3" cy="0.25" r="0.3">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ts-rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5cffd9" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.2"/>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5cffd9" stop-opacity=".65"/>
+      <stop offset=".5" stop-color="#a78bfa" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#d8bd83" stop-opacity=".6"/>
     </linearGradient>
-    <filter id="ts-soft">
-      <feGaussianBlur stdDeviation="0.8"/>
+    <clipPath id="globe-clip">
+      <circle cx="450" cy="210" r="132"/>
+    </clipPath>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="13"/>
     </filter>
   </defs>
 
-  <rect width="600" height="600" fill="#040614"/>
+  <rect width="900" height="420" fill="url(#space)"/>
 
-  <!-- Centered sphere -->
-  <g transform="translate(300,300) scale(1.35)">
-    <!-- Halo -->
-    <circle r="220" fill="url(#ts-halo)"/>
-    <!-- Sphere base -->
-    <circle r="160" fill="url(#ts-sphere)"/>
-    <!-- Specular shine -->
-    <circle r="160" fill="url(#ts-shine)"/>
-    <!-- Rim light -->
-    <circle r="160" fill="none" stroke="url(#ts-rim)" stroke-width="1.2"/>
+  <!-- Quiet star field -->
+  <g fill="#d8bd83">
+    <circle cx="102" cy="82" r="1.5" opacity=".65"/>
+    <circle cx="178" cy="316" r="1" opacity=".55"/>
+    <circle cx="272" cy="126" r="1.2" opacity=".45"/>
+    <circle cx="350" cy="55" r="1" opacity=".5"/>
+    <circle cx="565" cy="46" r="1.1" opacity=".5"/>
+    <circle cx="694" cy="94" r="1.4" opacity=".55"/>
+    <circle cx="774" cy="300" r="1.2" opacity=".5"/>
+    <circle cx="835" cy="174" r="1" opacity=".6"/>
+    <circle cx="724" cy="365" r="1" opacity=".4"/>
+    <circle cx="230" cy="220" r="1" opacity=".35"/>
+  </g>
+  <g fill="#5cffd9">
+    <circle cx="145" cy="188" r="1.8" opacity=".7"/>
+    <circle cx="306" cy="354" r="1.5" opacity=".6"/>
+    <circle cx="618" cy="342" r="1.6" opacity=".55"/>
+    <circle cx="795" cy="112" r="1.8" opacity=".6"/>
+  </g>
 
-    <!-- Latitude ellipses (rotating group) -->
-    <g filter="url(#ts-soft)">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
-      <ellipse rx="160" ry="60" fill="none" stroke="#5cffd9" stroke-width="0.6" opacity="0.5"/>
-      <ellipse rx="160" ry="60" fill="none" stroke="#5cffd9" stroke-width="0.6" opacity="0.4" transform="rotate(60)"/>
-      <ellipse rx="160" ry="60" fill="none" stroke="#5cffd9" stroke-width="0.6" opacity="0.4" transform="rotate(120)"/>
-      <ellipse rx="160" ry="20" fill="none" stroke="#a78bfa" stroke-width="0.5" opacity="0.4"/>
-      <ellipse rx="160" ry="100" fill="none" stroke="#a78bfa" stroke-width="0.5" opacity="0.4"/>
-      <ellipse rx="60" ry="160" fill="none" stroke="#5cffd9" stroke-width="0.5" opacity="0.35"/>
-      <ellipse rx="120" ry="160" fill="none" stroke="#5cffd9" stroke-width="0.5" opacity="0.35"/>
+  <!-- Fine constellation traces echoing the header -->
+  <g fill="none" stroke="#d8bd83" stroke-width="1" opacity=".28">
+    <path d="M92 250 L154 207 L213 239 L254 192"/>
+    <path d="M652 250 L704 218 L760 244 L816 202"/>
+  </g>
+  <g fill="#d8bd83" opacity=".6">
+    <circle cx="92" cy="250" r="2"/><circle cx="154" cy="207" r="2"/>
+    <circle cx="213" cy="239" r="2"/><circle cx="254" cy="192" r="2"/>
+    <circle cx="652" cy="250" r="2"/><circle cx="704" cy="218" r="2"/>
+    <circle cx="760" cy="244" r="2"/><circle cx="816" cy="202" r="2"/>
+  </g>
+
+  <!-- A calm globe, not a glowing helmet -->
+  <circle cx="450" cy="210" r="151" fill="#5cffd9" opacity=".045" filter="url(#soft-glow)"/>
+  <circle cx="450" cy="210" r="132" fill="url(#globe)" stroke="url(#orbit)" stroke-width="1.4"/>
+  <g clip-path="url(#globe-clip)" fill="none">
+    <ellipse cx="450" cy="210" rx="132" ry="48" stroke="#5cffd9" stroke-width="1" opacity=".32"/>
+    <ellipse cx="450" cy="210" rx="132" ry="88" stroke="#a78bfa" stroke-width=".8" opacity=".22"/>
+    <ellipse cx="450" cy="210" rx="48" ry="132" stroke="#5cffd9" stroke-width=".9" opacity=".27"/>
+    <ellipse cx="450" cy="210" rx="91" ry="132" stroke="#d8bd83" stroke-width=".7" opacity=".2" transform="rotate(32 450 210)"/>
+    <path d="M318 210 H582 M450 78 V342" stroke="#d8bd83" stroke-width=".7" opacity=".16"/>
+  </g>
+
+  <!-- A single restrained orbit -->
+  <ellipse cx="450" cy="210" rx="190" ry="77" fill="none" stroke="url(#orbit)" stroke-width="1" opacity=".48" transform="rotate(-16 450 210)"/>
+  <ellipse cx="450" cy="210" rx="174" ry="104" fill="none" stroke="#5cffd9" stroke-width=".7" opacity=".22" transform="rotate(24 450 210)"/>
+
+  <!-- Technologies as points on a quiet map -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing=".5">
+    <g transform="translate(282 173)">
+      <circle r="3" fill="#5cffd9"/><text x="-12" y="4" text-anchor="end" fill="#8debd9">react</text>
     </g>
-
-    <!-- Tech tokens (counter-rotating to stay readable) -->
-    <g font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="22s" repeatCount="indefinite"/>
-      <!-- Radius encodes tenure, and now actually does: 137 for the stable
-           ring, 113 for trusted, 92 for what is still new. The old positions
-           varied between 98 and 133 without meaning anything, which made the
-           caption beside the sphere a claim the picture did not support. -->
-      <g transform="translate(-135,-24)">
-        <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_one" data-max="8">react</text>
-      </g>
-      <g transform="translate(-69,-119)">
-        <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_two" data-max="14">js</text>
-      </g>
-      <g transform="translate(-105,88)">
-        <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_three" data-max="4">html</text>
-      </g>
-      <g transform="translate(98,57)">
-        <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_middle_one" data-max="3">vue</text>
-      </g>
-      <g transform="translate(10,113)">
-        <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_middle_two" data-max="4">css</text>
-      </g>
-      <!-- The two innermost sit on the right, where a right-hand label would
-           straddle the rim — so this one reads back toward its own dot. -->
-      <g transform="translate(86,-31)">
-        <circle r="3" fill="#a78bfa"/>
-        <text x="-10" y="4" text-anchor="end" fill="#a78bfa" data-slot="orbit_inner_one" data-max="20">vitest</text>
-      </g>
-      <g transform="translate(39,-83)">
-        <circle r="3" fill="#a78bfa"/>
-        <text x="10" y="4" fill="#a78bfa" data-slot="orbit_inner_two" data-max="9">node</text>
-      </g>
-      <g transform="translate(18,26)" opacity="0.7">
-        <text x="0" y="0" font-style="italic" fill="#fef3c7">// git</text>
-      </g>
+    <g transform="translate(373 94)">
+      <circle r="3" fill="#5cffd9"/><text x="0" y="-13" text-anchor="middle" fill="#8debd9">js</text>
     </g>
-
-    <!-- Center node -->
-    <circle r="5" fill="#fef3c7">
-      <animate attributeName="r" values="5;7;5" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="14" fill="none" stroke="#fef3c7" stroke-width="0.6" opacity="0.5">
-      <animate attributeName="r" values="14;22;14" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.5;0;0.5" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
+    <g transform="translate(350 290)">
+      <circle r="3" fill="#5cffd9"/><text x="-10" y="20" text-anchor="end" fill="#8debd9">html</text>
+    </g>
+    <g transform="translate(552 139)">
+      <circle r="3" fill="#5cffd9"/><text x="12" y="4" fill="#8debd9">vue</text>
+    </g>
+    <g transform="translate(548 276)">
+      <circle r="3" fill="#5cffd9"/><text x="12" y="4" fill="#8debd9">css</text>
+    </g>
+    <g transform="translate(468 326)">
+      <circle r="3" fill="#a78bfa"/><text x="0" y="20" text-anchor="middle" fill="#c1b2f3">vitest</text>
+    </g>
+    <g transform="translate(521 87)">
+      <circle r="3" fill="#a78bfa"/><text x="12" y="4" fill="#c1b2f3">node</text>
+    </g>
+    <g transform="translate(450 210)" opacity=".8">
+      <circle r="3.5" fill="#d8bd83"/>
+      <text x="0" y="24" text-anchor="middle" fill="#e6d5aa" font-size="10" letter-spacing="2">GIT</text>
+    </g>
   </g>
 </svg>
