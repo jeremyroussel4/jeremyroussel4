@@ -4,21 +4,42 @@
   <img src="./assets/star-atlas.svg" alt="Jérémy Roussel — Explorer. Construire. Comprendre." width="100%" />
 </p>
 
+## Technologies
+
 <p align="center">
-  <a href="https://github.com/jeremyroussel4">
-    <img src="./assets/git.svg" alt="Git" height="28" />
-  </a>
-  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+<p align="center">
+  <img src="./assets/tech-sphere.svg" alt="Sphère 3D de mes technologies" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Une cartographie de ce que j'utilise, de ce que j'explore et de ce que j'apprends encore.</sub>
+</p>
+
+<p align="center">
   <a href="https://coddy.tech/refer?ref=qfl8Zm3QtvWl">
-    <img src="https://avatars.githubusercontent.com/u/329484239?v=4" alt="Coddy" height="30" />
+    <img src="https://avatars.githubusercontent.com/u/329484239?v=4" alt="Coddy" height="32" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/jeremyroussel4">
+    <img src="./assets/git.svg" alt="GitHub" height="26" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roussel-812558258">
-    <img src="./assets/linkedin.svg" alt="LinkedIn" height="28" />
+    <img src="./assets/linkedin.svg" alt="LinkedIn" height="26" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://feedly.com/i/collection/content/user/b20eefd1-8207-46b6-81a9-19d86073d8f1/category/global.all">
-    <img src="./assets/feedly.svg" alt="Feedly" height="28" />
+    <img src="./assets/feedly.svg" alt="Feedly" height="26" />
   </a>
 </p>
 
@@ -41,16 +62,6 @@ J'apprends en construisant des projets, en testant des choses, en cherchant pour
 | [Riding Cities](https://github.com/jeremyroussel4/projet1_riding-cities) | Intégration web à partir d'une maquette |
 | [724 Events — campagne de tests](https://github.com/jeremyroussel4/campagne-tests-724events) | Tests fonctionnels et exploratoires, anomalies et bilan de campagne |
 | [Menu Maker — Qwenta](https://github.com/jeremyroussel4/menu-maker-qwenta) | Analyse du besoin, user stories, Kanban et spécifications techniques ; développement à venir |
-
-## Cartographie technique
-
-<p align="center">
-  <img src="./assets/tech-sphere.svg" alt="Sphère 3D de mes technologies" width="88%" />
-</p>
-
-<p align="center">
-  <sub>Une cartographie de ce que j'utilise, de ce que j'explore et de ce que j'apprends encore.</sub>
-</p>
 
 ## Veille & apprentissage
 
