@@ -13,9 +13,13 @@
     <img src="https://avatars.githubusercontent.com/u/329484239?v=4" alt="Coddy" height="32" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roussel-812558258">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://feedly.com/i/collection/content/user/b20eefd1-8207-46b6-81a9-19d86073d8f1/category/global.all">Feedly</a>
+  <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roussel-812558258">
+    <img src="./assets/linkedin.svg" alt="LinkedIn" height="30" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://feedly.com/i/collection/content/user/b20eefd1-8207-46b6-81a9-19d86073d8f1/category/global.all">
+    <img src="./assets/feedly.svg" alt="Feedly" height="30" />
+  </a>
 </p>
 
 ---
