@@ -1,82 +1,81 @@
-<h1 align="center">Bonjour, je suis Jérémy Roussel 👋</h1>
-<h3 align="center">Développement web · Qualité logicielle</h3>
+# Bonjour, moi c'est Jérémy 👋
 
-<p align="center">
-  Je développe des interfaces web et je m'intéresse à la qualité des applications et des parcours utilisateurs.
-  Ce profil rassemble mes projets de formation, mes réalisations front-end et mes travaux de conception et de test.
-</p>
+Je suis en reconversion vers les métiers du développement web et de la qualité logicielle.
 
----
+J'aime comprendre comment les choses fonctionnent, construire des interfaces, chercher pourquoi un parcours ne se comporte pas comme prévu… et reprendre le travail jusqu'à ce qu'il soit plus propre. J'apprends surtout en pratiquant, projet après projet.
 
-## 🧰 Technologies & outils
+Actuellement, je développe mes compétences en **JavaScript, React et Vue.js**, tout en continuant à explorer les méthodes de **test logiciel**.
+
+## 🛠️ Les technologies que j'explore
+
+J'ai regroupé ici les outils rencontrés dans mes projets et mon apprentissage. Ils n'ont pas tous le même niveau de pratique : certains sont utilisés dans des réalisations, d'autres sont en cours de découverte.
 
 ### Développement web
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,vite,nodejs,express,mongodb,sqlite,vitest,git,github,vscode" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Cloudinary-Image%20hosting-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-  <img src="https://img.shields.io/badge/jsPDF-PDF%20generation-FF6B6B?style=flat-square" alt="jsPDF" />
-  <img src="https://img.shields.io/badge/html--to--image-HTML%20capture-555555?style=flat-square" alt="html-to-image" />
-</p>
-
-### Qualité logicielle & tests
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Tests_fonctionnels-2F80ED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tests_exploratoires-6C5CE7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cas_de_test-00A884?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Analyse_d'anomalies-E17055?style=for-the-badge" />
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-### Outils & environnement
+### Back-end, données et tests
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=npm,postman,trello,notion,linux,apple" />
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
 </p>
+
+### Outils du quotidien
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
+</p>
+
+## 🧩 Quelques projets
+
+Voici quelques étapes de mon parcours. Chaque dépôt correspond à un apprentissage concret, avec ses découvertes, ses difficultés et ses améliorations.
+
+### Développement
+
+- **[Kasa](https://github.com/jeremyroussel4/kasa)** — Une application de location immobilière réalisée avec React. J'y travaille notamment les composants, les données, la navigation et les tests.
+- **[Portfolio Sophie Bluel](https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel)** — Une galerie dynamique en JavaScript, avec une interface d'administration et une API.
+- **[Print-it](https://github.com/jeremyroussel4/Print-it-JS)** — Un premier travail autour du DOM et d'un carrousel interactif.
+- **[Booki](https://github.com/jeremyroussel4/projet2-booki)** — Intégration responsive en HTML et CSS.
+- **[Riding Cities](https://github.com/jeremyroussel4/projet1_riding-cities)** — Travail d'intégration web à partir d'une maquette.
+
+### Qualité logicielle
+
+- **[Campagne de tests — 724 Events](https://github.com/jeremyroussel4/campagne-tests-724events)** — Préparer des cas de test, explorer les parcours, documenter les anomalies et rédiger un bilan de campagne. Un exercice qui m'a appris à observer précisément avant de conclure.
+
+### Conception de projet
+
+- **[Menu Maker — Qwenta](https://github.com/jeremyroussel4/menu-maker-qwenta)** — Projet 9 : analyse du besoin, user stories, organisation Kanban, veille et rédaction de spécifications techniques. La stack envisagée comprend Vue.js, Vite, Node.js, Express et MongoDB ; le développement de l'application reste à venir.
+
+## 📚 Apprendre et progresser
+
+Je continue à apprendre en alternant les projets, les exercices et la documentation. Voici notamment une plateforme que j'utilise pour pratiquer :
+
+- [Coddy](https://coddy.tech/refer?ref=qfl8Zm3QtvWl) — Exercices et parcours interactifs pour travailler la programmation.
+
+## 🤝 Me retrouver
+
+- [LinkedIn](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roussel-812558258)
+- [Mes dépôts GitHub](https://github.com/jeremyroussel4)
 
 ---
 
-## 🚀 Projets
-
-| Projet | Description | Technologies |
-|---|---|---|
-| [**Menu Maker — Qwenta**](https://github.com/jeremyroussel4/menu-maker-qwenta) | Projet 9 : cadrage fonctionnel et technique, veille, user stories, découpage Kanban et proposition d'architecture pour une application de création de menus. | **Stack envisagée :** Vue.js 3 · Vite · Node.js · Express · MongoDB · Cloudinary |
-| [**Kasa**](https://github.com/jeremyroussel4/kasa) | Application de location immobilière : composants réutilisables, navigation et affichage dynamique des logements. | React · React Router · Vite · Vitest |
-| [**Campagne de tests — 724 Events**](https://github.com/jeremyroussel4/campagne-tests-724events) | Préparation et exécution d'une campagne de tests fonctionnels et exploratoires, documentation des anomalies et bilan de campagne. | Test logiciel · Cahier de recette · Anomalies |
-| [**Portfolio Sophie Bluel**](https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel) | Galerie dynamique avec JavaScript, authentification et espace d'administration connecté à une API. | HTML · CSS · JavaScript · Node.js · Express · SQLite |
-| [**Print-it**](https://github.com/jeremyroussel4/Print-it-JS) | Intégration d'un carrousel interactif et manipulation du DOM en JavaScript. | HTML · CSS · JavaScript |
-| [**Booki**](https://github.com/jeremyroussel4/projet2-booki) | Intégration responsive d'une interface de recherche d'hébergements et d'activités. | HTML · CSS |
-| [**Riding Cities**](https://github.com/jeremyroussel4/projet1_riding-cities) | Intégration d'une page web à partir d'une maquette. | HTML · CSS |
-
----
-
-## 🧪 Compétences en qualité logicielle
-
-- Analyser un besoin et préparer des scénarios de test.
-- Concevoir et exécuter des cas de test fonctionnels.
-- Réaliser des tests exploratoires sur différents parcours.
-- Reproduire, qualifier et documenter des anomalies.
-- Rédiger un bilan de campagne et formuler une recommandation argumentée.
-
-## 📚 En formation continue
-
-Je consolide mes compétences en développement front-end et back-end, tout en approfondissant les pratiques de qualité logicielle : JavaScript, React, Vue.js, API REST, bases de données, conception de tests et documentation technique.
-
-## 📫 Me retrouver
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roussel-812558258">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/jeremyroussel4">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Apprendre, construire, tester et améliorer — un projet après l'autre.</i>
-</p>
+*Je suis encore en chemin, et c'est justement ce qui rend l'apprentissage intéressant : comprendre un peu mieux aujourd'hui ce qui me résistait hier.*
