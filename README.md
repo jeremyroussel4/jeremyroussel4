@@ -66,8 +66,7 @@ J'apprends en construisant des projets, en testant des choses, en cherchant pour
 ## Veille & apprentissage
 
 - [Coddy](https://coddy.tech/refer?ref=qfl8Zm3QtvWl) — exercices interactifs de programmation
-- [Feedly](https://feedly.com/i/collection/content/user/b20eefd1-8207-46b6-81a9-19d86073d8f1/category/global.all) — ma collection de veille *(à rendre publique pour garantir l'accès)*
-
+- [Feedly](https://feedly.com/i/collection/content/user/b20eefd1-8207-46b6-81a9-19d86073d8f1/category/global.all) — ma collection de veille
 ---
 
 <p align="center">
