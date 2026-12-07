@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 <p align="center">
-  <img src="./assets/tech-sphere.svg" alt="Sphère 3D de mes technologies" width="100%" />
+  <img src="./assets/tech-map.svg" alt="Sphère 3D de mes technologies" width="100%" />
 </p>
 
 <p align="center">
