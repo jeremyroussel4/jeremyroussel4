@@ -32,7 +32,7 @@ J'apprends en construisant des projets, en testant des choses, en cherchant pour
 
 <div align="center">
 
-<sub>Une petite cartographie de ce que j'utilise, de ce que j'explore et de ce que j'apprends encore.</sub>
+<sub>Une petite cartographie de ce que j'utilise, de ce que j'explore et de ce que j'apprends encore. Illustration adaptée du modèle <a href="https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/03-3d-immersive/tech-sphere">Tech Sphere</a>.</sub>
 
 </div>
 
