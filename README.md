@@ -1,4 +1,4 @@
-# J͉é͖͛rͅém̼y̻ͨ Ŕ̫o̽u̖s̃se͂l̥͋
+# Jérémy Roussel
 
 Reconversion vers la **qualité logicielle** et les tests.
 
