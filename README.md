@@ -16,7 +16,7 @@ Je construis actuellement un profil orienté QA : analyse de besoin, conception 
 
 | Projet | Focus |
 |--------|-------|
-| [Eco-Bliss-Bath-V2 — campagne de test automatisé]([(https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2)])| création de scripts d’automatisation en JavaScript avec Cypress |
+| [Eco-Bliss-Bath-V2 — campagne de test automatisé](https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2) | création de scripts d’automatisation en JavaScript avec Cypress |
 | [724 Events — campagne de tests](https://github.com/jeremyroussel4/campagne-tests-724events) | Tests fonctionnels & exploratoires, anomalies, bilan de campagne (NO GO) |
 | [Menu Maker — Qwenta](https://github.com/jeremyroussel4/menu-maker-qwenta) | Analyse du besoin, user stories, Kanban et spécifications techniques |
 | [Kasa](https://github.com/jeremyroussel4/kasa) | React – compréhension des composants et de la navigation |
