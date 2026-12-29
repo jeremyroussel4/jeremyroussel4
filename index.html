@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4e5">
+  <meta name="description" content="Portfolio de Jérémy Roussel — qualité logicielle, tests fonctionnels et automatisation.">
+  <title>Jérémy Roussel — Portfolio QA</title>
+  <style>
+    :root {
+      --sky: #a9d8e8; --sky-deep: #6eb6d1; --olive: #78834b;
+      --leaf: #a8b86b; --forest: #344b35; --sun: #f2cf69;
+      --cream: #fffbed; --paper: #f5f2df; --soil: #987b5c;
+      --ink: #2e3c2c; --muted: #65715b; --line: #dce2c8;
+      --white: #fffefa; --shadow: 0 16px 42px rgba(58, 76, 46, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink);
+      font-family: ui-rounded, "Avenir Next", Avenir, system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #eaf6f5 0, #f8f6e8 44rem, #f5f2df 100%);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header { padding: 22px 0; }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:-.03em; }
+    .brand-mark { width:38px; height:38px; display:grid; place-items:center; border-radius:50% 50% 45% 50%; background:var(--olive); color:white; font-size:20px; transform:rotate(-8deg); }
+    .nav-links { display:flex; gap:22px; flex-wrap:wrap; font-size:.92rem; color:var(--muted); }
+    .nav-links a { text-decoration:none; }
+    .nav-links a:hover { color:var(--forest); text-decoration:underline; text-underline-offset:4px; }
+    .hero {
+      position:relative; overflow:hidden; min-height:420px; border-radius:34px;
+      background:linear-gradient(180deg, #8fcde2 0%, #c8e7df 62%, #dce8b0 100%);
+      box-shadow:var(--shadow); display:flex; align-items:center;
+    }
+    .hero-copy { position:relative; z-index:2; max-width:650px; padding:64px clamp(28px, 7vw, 82px) 118px; }
+    .eyebrow { display:inline-flex; gap:8px; align-items:center; padding:7px 13px; border:1px solid rgba(52,75,53,.18); border-radius:99px; background:rgba(255,251,237,.68); color:var(--forest); font-size:.82rem; font-weight:750; }
+    h1 { margin:20px 0 12px; max-width:620px; font-size:clamp(2.5rem, 6vw, 5rem); line-height:.99; letter-spacing:-.065em; color:#29432f; }
+    .hero p { max-width:570px; margin:0; color:#354d3a; font-size:1.08rem; }
+    .hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .button { display:inline-flex; align-items:center; gap:8px; padding:12px 18px; border-radius:99px; text-decoration:none; font-weight:750; transition:transform .2s, box-shadow .2s; }
+    .button:hover { transform:translateY(-2px); box-shadow:0 8px 18px rgba(45,68,42,.16); }
+    .button.primary { background:var(--forest); color:white; }
+    .button.secondary { background:rgba(255,251,237,.85); color:var(--forest); }
+    .sun-disc { position:absolute; width:110px; height:110px; border-radius:50%; background:#ffe18a; right:13%; top:13%; box-shadow:0 0 0 18px rgba(255,225,138,.18), 0 0 70px rgba(255,239,173,.7); }
+    .landscape { position:absolute; left:0; right:0; bottom:0; width:100%; height:190px; }
+    section { padding:68px 0 0; }
+    .section-heading { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:24px; }
+    .kicker { color:var(--olive); text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; font-weight:850; }
+    h2 { margin:5px 0 0; color:var(--forest); font-size:clamp(1.8rem, 4vw, 2.65rem); letter-spacing:-.045em; line-height:1.1; }
+    .intro { max-width:620px; margin:12px 0 0; color:var(--muted); }
+    .project-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; }
+    .project {
+      background:rgba(255,254,250,.88); border:1px solid var(--line); border-radius:24px;
+      padding:24px; box-shadow:0 8px 26px rgba(58,76,46,.055);
+      display:flex; flex-direction:column; min-height:245px;
+    }
+    .project-top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .project-icon { width:46px; height:46px; display:grid; place-items:center; border-radius:16px; background:#edf1d8; font-size:23px; }
+    .status { display:inline-flex; align-items:center; gap:6px; border-radius:99px; padding:6px 10px; font-size:.75rem; font-weight:800; background:#edf2dc; color:#52672e; }
+    .status.gold { background:#fff3cd; color:#80621c; }
+    .status.blue { background:#e4f2f7; color:#356a7d; }
+    .project h3 { margin:17px 0 5px; font-size:1.22rem; letter-spacing:-.025em; color:var(--forest); }
+    .project p { margin:0; color:var(--muted); font-size:.94rem; }
+    .tags { display:flex; gap:7px; flex-wrap:wrap; margin:17px 0 20px; }
+    .tag { padding:5px 9px; border-radius:8px; background:#f1f0e4; color:#58624a; font-size:.75rem; font-weight:700; }
+    .project-link { margin-top:auto; color:#526b37; text-decoration:none; font-weight:800; font-size:.9rem; }
+    .project-link:hover { text-decoration:underline; text-underline-offset:4px; }
+    .skills-panel { display:grid; grid-template-columns:1.1fr .9fr; gap:18px; }
+    .soft-panel { background:#e9edda; border:1px solid #d8dfc2; border-radius:24px; padding:26px; }
+    .soft-panel.blue-panel { background:#e4f1f3; border-color:#cfe2e5; }
+    .soft-panel h3 { margin:0 0 14px; color:var(--forest); }
+    .skill-list { display:flex; flex-wrap:wrap; gap:9px; }
+    .skill { background:rgba(255,255,255,.72); border:1px solid rgba(95,117,68,.16); padding:8px 12px; border-radius:99px; font-size:.85rem; font-weight:700; color:#4c6040; }
+    .approach { margin:0; padding-left:19px; color:#53634d; }
+    .approach li { margin:8px 0; }
+    .contact { margin:68px 0 26px; padding:34px; border-radius:28px; background:var(--forest); color:#f8f5e7; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .contact h2 { color:#fff9e8; margin:0 0 8px; }
+    .contact p { color:#dce6c9; margin:0; }
+    .contact .button { background:var(--sun); color:#39472e; flex-shrink:0; }
+    footer { padding:18px 0 34px; color:#758064; font-size:.82rem; text-align:center; }
+    .clover { color:#728947; }
+    @media (max-width:720px) {
+      .nav-links { gap:12px; font-size:.82rem; }
+      .hero { min-height:470px; }
+      .hero-copy { padding:45px 25px 130px; }
+      .sun-disc { right:8%; top:8%; width:76px; height:76px; }
+      .project-grid, .skills-panel { grid-template-columns:1fr; }
+      .section-heading { display:block; }
+      .contact { display:block; padding:27px; }
+      .contact .button { margin-top:20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="Navigation principale">
+      <a class="brand" href="#accueil"><span class="brand-mark">☘</span><span>Jérémy Roussel</span></a>
+      <div class="nav-links">
+        <a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="sun-disc" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <span class="eyebrow">☀️ Portfolio · Qualité logicielle & QA</span>
+        <h1 id="hero-title">Tester avec méthode. Améliorer avec soin.</h1>
+        <p>Je suis Jérémy Roussel, en reconversion vers la qualité logicielle. J’explore les parcours utilisateurs, conçois des campagnes de tests et développe progressivement mes compétences en automatisation.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projets">Découvrir mes projets <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="https://www.linkedin.com/in/jérémy-roussel-812558258" target="_blank" rel="noreferrer">Me contacter ↗</a>
+        </div>
+      </div>
+      <svg class="landscape" viewBox="0 0 1440 260" preserveAspectRatio="none" role="img" aria-label="Paysage stylisé de collines vertes sous un ciel bleu">
+        <path d="M0 105 C210 45 340 145 540 105 S880 35 1080 95 S1300 120 1440 58 L1440 260 L0 260Z" fill="#b9c982"/>
+        <path d="M0 150 C180 90 340 190 550 145 S900 100 1090 150 S1300 170 1440 120 L1440 260 L0 260Z" fill="#91a85d"/>
+        <path d="M0 195 C250 150 410 220 650 178 S1050 155 1220 195 S1360 190 1440 178 L1440 260 L0 260Z" fill="#667d48"/>
+        <path d="M0 228 Q300 192 570 224 T1100 220 T1440 220 L1440 260 L0 260Z" fill="#806d4d"/>
+        <g fill="#f8e6a5" opacity=".9"><circle cx="130" cy="205" r="3"/><circle cx="210" cy="185" r="2.5"/><circle cx="350" cy="222" r="3"/><circle cx="970" cy="193" r="2.5"/><circle cx="1190" cy="210" r="3"/><circle cx="1330" cy="185" r="2.5"/></g>
+      </svg>
+    </section>
+
+    <section id="projets">
+      <div class="section-heading">
+        <div><div class="kicker">Le jardin des réalisations</div><h2>Projets & expériences</h2><p class="intro">Des projets de formation pour pratiquer, observer, documenter et progresser. Chaque carte mène au dépôt correspondant.</p></div>
+      </div>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🧪</span><span class="status blue">Automatisation</span></div>
+          <h3>Eco-Bliss Bath</h3><p>Préparation d’une campagne de tests automatisés avec Cypress et JavaScript.</p>
+          <div class="tags"><span class="tag">Cypress</span><span class="tag">JavaScript</span><span class="tag">Tests E2E</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🔎</span><span class="status">Projet validé · 14 août 2026</span></div>
+          <h3>724 Events</h3><p>Campagne fonctionnelle et exploratoire : cahier de recette, anomalies, exécution et bilan. Recommandation de mise en production : NO GO, au vu des défauts constatés.</p>
+          <div class="tags"><span class="tag">Tests fonctionnels</span><span class="tag">Exploratoire</span><span class="tag">Anomalies</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/campagne-tests-724events" target="_blank" rel="noreferrer">Voir les livrables ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🧭</span><span class="status gold">Analyse & conception</span></div>
+          <h3>Menu Maker — Qwenta</h3><p>Analyse du besoin, user stories, organisation Kanban et spécifications techniques pour une application de création de menus.</p>
+          <div class="tags"><span class="tag">Agile</span><span class="tag">Kanban</span><span class="tag">Spécifications</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/menu-maker-qwenta" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🏡</span><span class="status blue">Développement web</span></div>
+          <h3>Kasa</h3><p>Projet React autour des composants, de la structuration de l’interface et de la navigation.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Router</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/kasa" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🪴</span><span class="status blue">Développement web</span></div>
+          <h3>Portfolio Sophie Bluel</h3><p>Manipulation du DOM, échanges avec une API et interactions JavaScript.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">DOM</span><span class="tag">API</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🎞️</span><span class="status blue">Développement web</span></div>
+          <h3>Print-it</h3><p>Exercices d’interactivité et de programmation en JavaScript.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">DOM</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/Print-it-JS" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-icon">🏖️</span><span class="status blue">Intégration web</span></div>
+          <h3>Booki</h3><p>Intégration d’une interface responsive en HTML et CSS.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span></div>
+          <a class="project-link" href="https://github.com/jeremyroussel4/projet2-booki" target="_blank" rel="noreferrer">Voir le projet sur GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="competences">
+      <div class="section-heading"><div><div class="kicker">Ce que je cultive</div><h2>Compétences & démarche</h2></div></div>
+      <div class="skills-panel">
+        <div class="soft-panel">
+          <h3>🌱 Compétences techniques</h3>
+          <div class="skill-list">
+            <span class="skill">Tests fonctionnels</span><span class="skill">Tests exploratoires</span>
+            <span class="skill">Cypress</span><span class="skill">JavaScript</span>
+            <span class="skill">HTML / CSS</span><span class="skill">React</span>
+            <span class="skill">API</span><span class="skill">Git / GitHub</span>
+            <span class="skill">Cas de test</span><span class="skill">Suivi d’anomalies</span>
+            <span class="skill">User stories</span><span class="skill">Kanban</span>
+          </div>
+        </div>
+        <div class="soft-panel blue-panel">
+          <h3>🍀 Ma façon de travailler</h3>
+          <ul class="approach">
+            <li>Comprendre le besoin et les risques.</li>
+            <li>Construire des scénarios pertinents.</li>
+            <li>Observer et documenter les résultats.</li>
+            <li>Communiquer clairement les anomalies.</li>
+            <li>Améliorer la couverture de test pas à pas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div><h2>Faisons pousser la qualité. ☀️</h2><p>Vous souhaitez échanger autour d’un projet ou d’une opportunité QA ?</p></div>
+      <a class="button" href="https://www.linkedin.com/in/jérémy-roussel-812558258" target="_blank" rel="noreferrer">Retrouvons-nous sur LinkedIn ↗</a>
+    </section>
+  </main>
+  <footer class="wrap">Fait avec soin par Jérémy Roussel <span class="clover">☘</span> · Portfolio qualité logicielle</footer>
+</body>
+</html>
