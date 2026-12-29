@@ -30,7 +30,6 @@
     Cahier de recette, exécution des tests, documentation des anomalies et bilan de campagne.<br><br>
     <code>Tests fonctionnels</code> <code>Exploratoire</code> <code>Qualité</code><br><br>
     <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
-    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/campagne-tests-724events">Découvrir les livrables</a>
   </td></tr>
 </table>
