@@ -18,6 +18,7 @@
     <b>Automatisation des tests</b><br>
     Campagne de tests automatisés avec JavaScript et Cypress.<br><br>
     <code>JavaScript</code> <code>Cypress</code> <code>Tests E2E</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2">Découvrir le projet</a>
   </td></tr>
 </table>
@@ -29,6 +30,7 @@
     Cahier de recette, exécution des tests, documentation des anomalies et bilan de campagne.<br><br>
     <code>Tests fonctionnels</code> <code>Exploratoire</code> <code>Qualité</code><br><br>
     <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/campagne-tests-724events">Découvrir les livrables</a>
   </td></tr>
 </table>
@@ -39,6 +41,7 @@
     <b>Analyse du besoin et conception</b><br>
     User stories, organisation Kanban, spécifications techniques et structuration du projet.<br><br>
     <code>Agile</code> <code>Kanban</code> <code>Spécifications</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/menu-maker-qwenta">Découvrir le projet</a>
   </td></tr>
 </table>
@@ -49,6 +52,7 @@
     <b>Développement avec React</b><br>
     Composants, navigation et structuration d'une application web.<br><br>
     <code>React</code> <code>JavaScript</code> <code>React Router</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/kasa">Découvrir le projet</a>
   </td></tr>
 </table>
@@ -59,6 +63,7 @@
     <b>JavaScript et interactions web</b><br>
     Manipulation du DOM, échanges avec une API et gestion des interactions.<br><br>
     <code>JavaScript</code> <code>DOM</code> <code>API</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel">Découvrir le projet</a>
   </td></tr>
 </table>
@@ -69,6 +74,7 @@
     <b>Programmation JavaScript</b><br>
     Interactivité et manipulation du contenu d'une page web.<br><br>
     <code>JavaScript</code> <code>DOM</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/Print-it-JS">Découvrir le projet</a>
   </td></tr>
 </table>
@@ -79,6 +85,7 @@
     <b>Intégration web responsive</b><br>
     Création d'une interface adaptative avec HTML et CSS.<br><br>
     <code>HTML</code> <code>CSS</code> <code>Responsive</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
     🌱 <a href="https://github.com/jeremyroussel4/projet2-booki">Découvrir le projet</a>
   </td></tr>
 </table>
