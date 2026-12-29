@@ -4,8 +4,8 @@
 
 > *Observer avec attention, tester avec méthode et contribuer à des logiciels plus fiables.*
 
-Bienvenue dans mon espace GitHub !  
-Je suis en reconversion vers la **qualité logicielle** et je construis progressivement mes compétences en analyse des besoins, conception de tests, investigation d'anomalies et automatisation.
+Bienvenue dans mon espace GitHub.  
+Je suis en reconversion vers la **qualité logicielle** et je développe mes compétences en analyse des besoins, conception de tests, investigation et automatisation.
 
 <p align="center">
   <img src="https://img.shields.io/badge/QA-Qualit%C3%A9%20logicielle-526B3A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Qualité logicielle">
@@ -20,94 +20,133 @@ Je suis en reconversion vers la **qualité logicielle** et je construis progress
 *Un parcours fait de pratique, d'observation et d'amélioration continue.*
 
 <table>
-  <tr>
-    <td bgcolor="#EAF1DD" width="50%">
-      <h3>🧪 Eco-Bliss Bath</h3>
-      <p><b>Automatisation des tests</b></p>
-      <p>Préparation d'une campagne de tests automatisés avec JavaScript et Cypress.</p>
-      <p><code>JavaScript</code> <code>Cypress</code> <code>Tests E2E</code></p>
-      <a href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2">🌱 Voir le projet</a>
-    </td>
-    <td bgcolor="#E5F1F4" width="50%">
-      <h3>🔎 724 Events</h3>
-      <p><b>Campagne de tests fonctionnels et exploratoires</b></p>
-      <p>Cahier de recette, exécution des tests, documentation des anomalies et bilan de campagne.</p>
-      <p><code>Tests fonctionnels</code> <code>Exploratoire</code> <code>Anomalies</code></p>
-      <p>☘️ <b>Projet de formation validé</b> — 14 août 2026<br>⚠️ Recommandation de campagne : <b>NO GO</b>, au regard des anomalies constatées.</p>
-      <a href="https://github.com/jeremyroussel4/campagne-tests-724events">🌱 Voir les livrables</a>
-    </td>
-  </tr>
-  <tr>
-    <td bgcolor="#F4F0DF">
-      <h3>🧭 Menu Maker — Qwenta</h3>
-      <p><b>Analyse du besoin et conception</b></p>
-      <p>Travail sur les user stories, l'organisation Kanban, les spécifications techniques et la structuration du projet.</p>
-      <p><code>Agile</code> <code>Kanban</code> <code>Spécifications</code></p>
-      <a href="https://github.com/jeremyroussel4/menu-maker-qwenta">🌱 Voir le projet</a>
-    </td>
-    <td bgcolor="#EAF1DD">
-      <h3>🏡 Kasa</h3>
-      <p><b>Développement avec React</b></p>
-      <p>Travail sur les composants, la navigation et la structuration d'une application web.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>React Router</code></p>
-      <a href="https://github.com/jeremyroussel4/kasa">🌱 Voir le projet</a>
-    </td>
-  </tr>
-  <tr>
-    <td bgcolor="#E5F1F4">
-      <h3>🪴 Portfolio Sophie Bluel</h3>
-      <p><b>JavaScript et interactions web</b></p>
-      <p>Manipulation du DOM, échanges avec une API et gestion des interactions.</p>
-      <p><code>JavaScript</code> <code>DOM</code> <code>API</code></p>
-      <a href="https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel">🌱 Voir le projet</a>
-    </td>
-    <td bgcolor="#F4F0DF">
-      <h3>🎞️ Print-it</h3>
-      <p><b>Programmation JavaScript</b></p>
-      <p>Exercices d'interactivité et de manipulation du contenu d'une page web.</p>
-      <p><code>JavaScript</code> <code>DOM</code></p>
-      <a href="https://github.com/jeremyroussel4/Print-it-JS">🌱 Voir le projet</a>
-    </td>
-  </tr>
-  <tr>
-    <td bgcolor="#EAF1DD">
-      <h3>🏖️ Booki</h3>
-      <p><b>Intégration web responsive</b></p>
-      <p>Création d'une interface adaptative avec HTML et CSS.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>Responsive</code></p>
-      <a href="https://github.com/jeremyroussel4/projet2-booki">🌱 Voir le projet</a>
-    </td>
-    <td bgcolor="#E5F1F4">
-      <h3>🌼 D'autres pousses à venir</h3>
-      <p><b>Apprendre, pratiquer, progresser</b></p>
-      <p>De nouveaux exercices et projets viendront enrichir ce portfolio au fil de mon parcours.</p>
-      <p>☀️ <b>En construction</b></p>
-    </td>
-  </tr>
+  <tr><td bgcolor="#EAF1DD">
+    ### 🧪 Eco-Bliss Bath
+    **Automatisation des tests**
+
+    Préparation d'une campagne de tests automatisés avec JavaScript et Cypress.
+
+    `JavaScript` · `Cypress` · `Tests E2E`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#E5F1F4">
+    ### 🔎 724 Events
+    **Campagne de tests fonctionnels et exploratoires**
+
+    Préparation du cahier de recette, exécution des tests, documentation des anomalies et rédaction du bilan de campagne.
+
+    `Tests fonctionnels` · `Exploratoire` · `Bilan de campagne`
+
+    ☘️ **Projet de formation validé** · 14 août 2026
+
+    Une démarche complète d'analyse et de restitution, avec des recommandations de correction et de vérification avant mise en production.
+
+    🌱 [Découvrir les livrables](https://github.com/jeremyroussel4/campagne-tests-724events)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#F4F0DF">
+    ### 🧭 Menu Maker — Qwenta
+    **Analyse du besoin et conception**
+
+    Travail sur les user stories, l'organisation Kanban, les spécifications techniques et la structuration du projet.
+
+    `Agile` · `Kanban` · `Spécifications`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/menu-maker-qwenta)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#EAF1DD">
+    ### 🏡 Kasa
+    **Développement avec React**
+
+    Travail sur les composants, la navigation et la structuration d'une application web.
+
+    `React` · `JavaScript` · `React Router`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/kasa)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#E5F1F4">
+    ### 🪴 Portfolio Sophie Bluel
+    **JavaScript et interactions web**
+
+    Manipulation du DOM, échanges avec une API et gestion des interactions.
+
+    `JavaScript` · `DOM` · `API`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#F4F0DF">
+    ### 🎞️ Print-it
+    **Programmation JavaScript**
+
+    Exercices d'interactivité et de manipulation du contenu d'une page web.
+
+    `JavaScript` · `DOM`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Print-it-JS)
+  </td></tr>
+</table>
+
+<table>
+  <tr><td bgcolor="#EAF1DD">
+    ### 🏖️ Booki
+    **Intégration web responsive**
+
+    Création d'une interface adaptative avec HTML et CSS.
+
+    `HTML` · `CSS` · `Responsive`
+
+    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/projet2-booki)
+  </td></tr>
 </table>
 
 ---
 
 ## 🌱 Compétences que je cultive
 
-| Domaine | Pratiques et outils |
-|:--|:--|
-| 🧪 **Tests** | Tests fonctionnels, exploratoires, cas de test, cahier de recette |
-| 🔍 **Qualité** | Analyse des anomalies, reproduction, sévérité, bilan de campagne |
-| ⚙️ **Automatisation** | JavaScript, Cypress — montée en compétence |
-| 💻 **Développement web** | HTML, CSS, JavaScript, React |
-| 🗂️ **Organisation** | User stories, spécifications, Kanban, démarche Agile |
-| 🔧 **Outils** | Git, GitHub |
+**🧪 Tests logiciels**  
+Tests fonctionnels, exploratoires, cas de test et cahier de recette.
+
+**🔍 Qualité logicielle**  
+Analyse des anomalies, reproduction, qualification et bilan de campagne.
+
+**⚙️ Automatisation**  
+JavaScript et Cypress, avec une progression continue.
+
+**💻 Développement web**  
+HTML, CSS, JavaScript et React.
+
+**🗂️ Organisation**  
+User stories, spécifications, Kanban et démarche Agile.
+
+**🔧 Outils**  
+Git et GitHub.
+
+---
 
 ## ☘️ Ma démarche
 
-- **Comprendre** le besoin, les attentes et les risques.
-- **Préparer** des scénarios de test pertinents.
-- **Exécuter** les tests et observer les résultats.
-- **Documenter** les anomalies de façon claire et reproductible.
-- **Partager** un bilan utile à la décision.
+- 🌿 **Comprendre** le besoin, les attentes et les risques.
+- 🌱 **Préparer** des scénarios de test pertinents.
+- 🔎 **Explorer** les fonctionnalités et observer les résultats.
+- 📝 **Documenter** les constats de façon claire et reproductible.
+- 🤝 **Partager** un bilan utile à toute l'équipe.
 
-Pour moi, un résultat de test doit rester fidèle à ce qui a été observé : une campagne peut être menée à bien et conclure qu'une mise en production n'est pas encore souhaitable.
+Je veille à présenter les résultats avec précision et transparence, afin que les équipes disposent d'éléments concrets pour faire progresser la qualité du produit.
 
 ---
 
