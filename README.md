@@ -15,11 +15,11 @@
 <table>
   <tr><td bgcolor="#EAF1DD">
     <h3>🧪 Eco-Bliss Bath</h3>
-    <b>Automatisation des tests</b><br>
+    <b>Automatisation des tests — projet en cours</b><br>
     Campagne de tests automatisés avec JavaScript et Cypress.<br><br>
     <code>JavaScript</code> <code>Cypress</code> <code>Tests E2E</code><br><br>
-    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
-    🌱 <a href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2">Découvrir le projet</a>
+    <img src="https://img.shields.io/badge/Projet-En%20cours-6AAFC4?style=flat-square&logo=github&logoColor=white" alt="Projet en cours"><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-tests">Découvrir le projet</a>
   </td></tr>
 </table>
 
