@@ -2,169 +2,111 @@
 
 ### 🌿 Qualité logicielle · Tests fonctionnels · Automatisation QA
 
-> *Observer avec attention, tester avec méthode et contribuer à des logiciels plus fiables.*
-
-Bienvenue dans mon espace GitHub.  
-Je suis en reconversion vers la **qualité logicielle** et je développe mes compétences en analyse des besoins, conception de tests, investigation et automatisation.
-
 <p align="center">
-  <img src="https://img.shields.io/badge/QA-Qualit%C3%A9%20logicielle-526B3A?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Qualité logicielle">
-  <img src="https://img.shields.io/badge/Tests-Fonctionnels-6AA6B8?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Tests fonctionnels">
-  <img src="https://img.shields.io/badge/Automatisation-Cypress-78834B?style=for-the-badge&logo=cypress&logoColor=white" alt="Automatisation Cypress">
+  <img src="https://img.shields.io/badge/QA-Qualit%C3%A9%20logicielle-607A43?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Qualité logicielle">
+  <img src="https://img.shields.io/badge/Tests-Fonctionnels-69AFC4?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Tests fonctionnels">
+  <img src="https://img.shields.io/badge/Automatisation-Cypress-82934F?style=for-the-badge&logo=cypress&logoColor=white" alt="Automatisation Cypress">
 </p>
 
 ---
 
 ## 🍀 Mes projets
 
-*Un parcours fait de pratique, d'observation et d'amélioration continue.*
-
 <table>
   <tr><td bgcolor="#EAF1DD">
-    ### 🧪 Eco-Bliss Bath
-    **Automatisation des tests**
-
-    Préparation d'une campagne de tests automatisés avec JavaScript et Cypress.
-
-    `JavaScript` · `Cypress` · `Tests E2E`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2)
+    <h3>🧪 Eco-Bliss Bath</h3>
+    <b>Automatisation des tests</b><br>
+    Campagne de tests automatisés avec JavaScript et Cypress.<br><br>
+    <code>JavaScript</code> <code>Cypress</code> <code>Tests E2E</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/Eco-Bliss-Bath-V2">Découvrir le projet</a>
   </td></tr>
 </table>
 
 <table>
-  <tr><td bgcolor="#E5F1F4">
-    ### 🔎 724 Events
-    **Campagne de tests fonctionnels et exploratoires**
-
-    Préparation du cahier de recette, exécution des tests, documentation des anomalies et rédaction du bilan de campagne.
-
-    `Tests fonctionnels` · `Exploratoire` · `Bilan de campagne`
-
-    ☘️ **Projet de formation validé** · 14 août 2026
-
-    Une démarche complète d'analyse et de restitution, avec des recommandations de correction et de vérification avant mise en production.
-
-    🌱 [Découvrir les livrables](https://github.com/jeremyroussel4/campagne-tests-724events)
+  <tr><td bgcolor="#E3F1F5">
+    <h3>☘️ 724 Events</h3>
+    <b>Tests fonctionnels et exploratoires</b><br>
+    Cahier de recette, exécution des tests, documentation des anomalies et bilan de campagne.<br><br>
+    <code>Tests fonctionnels</code> <code>Exploratoire</code> <code>Qualité</code><br><br>
+    <img src="https://img.shields.io/badge/Projet-Valid%C3%A9-668747?style=flat-square&logo=github&logoColor=white" alt="Projet validé"><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/campagne-tests-724events">Découvrir les livrables</a>
   </td></tr>
 </table>
 
 <table>
-  <tr><td bgcolor="#F4F0DF">
-    ### 🧭 Menu Maker — Qwenta
-    **Analyse du besoin et conception**
-
-    Travail sur les user stories, l'organisation Kanban, les spécifications techniques et la structuration du projet.
-
-    `Agile` · `Kanban` · `Spécifications`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/menu-maker-qwenta)
+  <tr><td bgcolor="#F5F1DE">
+    <h3>🌼 Menu Maker — Qwenta</h3>
+    <b>Analyse du besoin et conception</b><br>
+    User stories, organisation Kanban, spécifications techniques et structuration du projet.<br><br>
+    <code>Agile</code> <code>Kanban</code> <code>Spécifications</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/menu-maker-qwenta">Découvrir le projet</a>
   </td></tr>
 </table>
 
 <table>
   <tr><td bgcolor="#EAF1DD">
-    ### 🏡 Kasa
-    **Développement avec React**
-
-    Travail sur les composants, la navigation et la structuration d'une application web.
-
-    `React` · `JavaScript` · `React Router`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/kasa)
+    <h3>🏡 Kasa</h3>
+    <b>Développement avec React</b><br>
+    Composants, navigation et structuration d'une application web.<br><br>
+    <code>React</code> <code>JavaScript</code> <code>React Router</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/kasa">Découvrir le projet</a>
   </td></tr>
 </table>
 
 <table>
-  <tr><td bgcolor="#E5F1F4">
-    ### 🪴 Portfolio Sophie Bluel
-    **JavaScript et interactions web**
-
-    Manipulation du DOM, échanges avec une API et gestion des interactions.
-
-    `JavaScript` · `DOM` · `API`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel)
+  <tr><td bgcolor="#E3F1F5">
+    <h3>🪴 Portfolio Sophie Bluel</h3>
+    <b>JavaScript et interactions web</b><br>
+    Manipulation du DOM, échanges avec une API et gestion des interactions.<br><br>
+    <code>JavaScript</code> <code>DOM</code> <code>API</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/Portfolio-architecte-sophie-bluel">Découvrir le projet</a>
   </td></tr>
 </table>
 
 <table>
-  <tr><td bgcolor="#F4F0DF">
-    ### 🎞️ Print-it
-    **Programmation JavaScript**
-
-    Exercices d'interactivité et de manipulation du contenu d'une page web.
-
-    `JavaScript` · `DOM`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/Print-it-JS)
+  <tr><td bgcolor="#F5F1DE">
+    <h3>🎨 Print-it</h3>
+    <b>Programmation JavaScript</b><br>
+    Interactivité et manipulation du contenu d'une page web.<br><br>
+    <code>JavaScript</code> <code>DOM</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/Print-it-JS">Découvrir le projet</a>
   </td></tr>
 </table>
 
 <table>
   <tr><td bgcolor="#EAF1DD">
-    ### 🏖️ Booki
-    **Intégration web responsive**
-
-    Création d'une interface adaptative avec HTML et CSS.
-
-    `HTML` · `CSS` · `Responsive`
-
-    🌱 [Découvrir le projet](https://github.com/jeremyroussel4/projet2-booki)
+    <h3>🏖️ Booki</h3>
+    <b>Intégration web responsive</b><br>
+    Création d'une interface adaptative avec HTML et CSS.<br><br>
+    <code>HTML</code> <code>CSS</code> <code>Responsive</code><br><br>
+    🌱 <a href="https://github.com/jeremyroussel4/projet2-booki">Découvrir le projet</a>
   </td></tr>
 </table>
 
 ---
 
-## 🌱 Compétences que je cultive
+## 🌱 Compétences
 
-**🧪 Tests logiciels**  
-Tests fonctionnels, exploratoires, cas de test et cahier de recette.
-
-**🔍 Qualité logicielle**  
-Analyse des anomalies, reproduction, qualification et bilan de campagne.
-
-**⚙️ Automatisation**  
-JavaScript et Cypress, avec une progression continue.
-
-**💻 Développement web**  
-HTML, CSS, JavaScript et React.
-
-**🗂️ Organisation**  
-User stories, spécifications, Kanban et démarche Agile.
-
-**🔧 Outils**  
-Git et GitHub.
+<p>
+  <img src="https://img.shields.io/badge/Tests%20fonctionnels-668747?style=for-the-badge" alt="Tests fonctionnels">
+  <img src="https://img.shields.io/badge/Tests%20exploratoires-6AAFC4?style=for-the-badge" alt="Tests exploratoires">
+  <img src="https://img.shields.io/badge/Cas%20de%20test-82934F?style=for-the-badge" alt="Cas de test">
+  <img src="https://img.shields.io/badge/Cypress-6AAFC4?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress">
+  <img src="https://img.shields.io/badge/JavaScript-82934F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-6AAFC4?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/HTML%20%26%20CSS-668747?style=for-the-badge&logo=html5&logoColor=white" alt="HTML et CSS">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-82934F?style=for-the-badge&logo=github&logoColor=white" alt="Git et GitHub">
+  <img src="https://img.shields.io/badge/Kanban-6AAFC4?style=for-the-badge" alt="Kanban">
+  <img src="https://img.shields.io/badge/Agile-668747?style=for-the-badge" alt="Agile">
+</p>
 
 ---
-
-## ☘️ Ma démarche
-
-- 🌿 **Comprendre** le besoin, les attentes et les risques.
-- 🌱 **Préparer** des scénarios de test pertinents.
-- 🔎 **Explorer** les fonctionnalités et observer les résultats.
-- 📝 **Documenter** les constats de façon claire et reproductible.
-- 🤝 **Partager** un bilan utile à toute l'équipe.
-
-Je veille à présenter les résultats avec précision et transparence, afin que les équipes disposent d'éléments concrets pour faire progresser la qualité du produit.
-
----
-
-## ☀️ Mon objectif
-
-Rejoindre une équipe en tant que **testeur logiciel / QA**, sur des missions de tests fonctionnels et, progressivement, d'automatisation.
-
-Je suis particulièrement intéressé par les environnements où la qualité se construit avec les développeurs, les équipes produit et les utilisateurs.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jérémy-roussel-812558258">
-    <img src="https://img.shields.io/badge/LinkedIn-Échangeons-6AA6B8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-LinkedIn-6AAFC4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/jeremyroussel4">
-    <img src="https://img.shields.io/badge/GitHub-Mes%20dépôts-526B3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-Mes%20dépôts-668747?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-</p>
-
-<p align="center">
-  <sub>🌿 Jérémy Roussel · Un pas après l'autre, avec méthode et curiosité. ☘️</sub>
 </p>
